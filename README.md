@@ -3,7 +3,7 @@
 Este repositorio contiene las practicas y desarrollos correspondientes al segundo parcial de la asignatura
 
 ## Equipo de Trabajo
-* Saul Nuñez Velasco
+* Núñez Velasco Saúl
 * Sanchez Romero Diego
 * Rios Solorio Samanta
 
